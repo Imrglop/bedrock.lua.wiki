@@ -39,7 +39,7 @@ This code will check if the player is loaded, then it will set only the Y veloci
 
 There are currently only a few ways to interact with the addon engine. One way is to get the open [JSON ui](https://wiki.bedrock.dev/concepts/json-ui) like `inventory_screen`, `crafting_screen`, `chat_screen`, `in_game_play_screen`, etc.
 
-```
+```lua
 Game = System.Game;
 AddonEngine = Game.AddonEngine;
 Keyboard = System.Keyboard;
@@ -58,7 +58,7 @@ You can set key states, see if a key is held, send keys, and run a function when
 
 Here's an example, expanding on the above code:
 
-```
+```lua
 Game = System.Game;
 AddonEngine = Game.AddonEngine;
 Keyboard = System.Keyboard;
